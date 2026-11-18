@@ -2,7 +2,7 @@
 
 Code for the paper
 
-> Kaya, Y. Auditing the official SWOT lake storage-change product and its stated uncertainty at 187 gauged reservoirs. Submitted to *Advances in Water Resources*.
+> Kaya, Y. Auditing the official SWOT lake storage-change product and its stated uncertainty at 187 gauged reservoirs. Submitted to *Hydrological Processes*.
 
 The analysis evaluates the storage-change attributes (`ds1_l`, `ds1_q`, `ds2_l`, `ds2_q`) and the stated uncertainties (`wse_u`, `area_tot_u`, `ds1_l_u`) of the SWOT LakeSP Prior product against daily reservoir records.
 
