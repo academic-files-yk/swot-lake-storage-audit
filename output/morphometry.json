@@ -1,0 +1,226 @@
+{
+ "n_lakes": 187,
+ "n_linked": 166,
+ "link_dist_km_median": 2.9810945383902085,
+ "link_area_ratio_median": 0.9742438929094246,
+ "sample": {
+  "sdi_p5_p50_p95": [
+   1.27,
+   2.29,
+   5.4
+  ],
+  "area_p5_p50_p95": [
+   0.25,
+   5.57,
+   101.27
+  ],
+  "depth_p5_p50_p95": [
+   3.5,
+   16.0,
+   58.6
+  ]
+ },
+ "spearman": {
+  "sdi_vs_wse_nmad": {
+   "n": 151,
+   "rho": -0.055,
+   "p": 0.5006912564334474
+  },
+  "sdi_vs_area_nmad": {
+   "n": 39,
+   "rho": 0.031,
+   "p": 0.8505306421994677
+  },
+  "sdi_vs_nrmse_prod": {
+   "n": 166,
+   "rho": 0.019,
+   "p": 0.8106985344901606
+  },
+  "sdi_vs_nrmse_trap": {
+   "n": 166,
+   "rho": 0.086,
+   "p": 0.26894909079031015
+  },
+  "sdi_vs_ratio_prod_trap": {
+   "n": 166,
+   "rho": -0.038,
+   "p": 0.6226685103094928
+  },
+  "sdi_vs_cov_model": {
+   "n": 166,
+   "rho": 0.307,
+   "p": 5.632699855306865e-05
+  },
+  "log_area_vs_wse_nmad": {
+   "n": 151,
+   "rho": -0.096,
+   "p": 0.2427278699384836
+  },
+  "log_area_vs_area_nmad": {
+   "n": 39,
+   "rho": -0.004,
+   "p": 0.9804850078178743
+  },
+  "log_area_vs_nrmse_prod": {
+   "n": 166,
+   "rho": -0.066,
+   "p": 0.397749624253322
+  },
+  "log_area_vs_nrmse_trap": {
+   "n": 166,
+   "rho": 0.055,
+   "p": 0.4820632000854333
+  },
+  "log_area_vs_ratio_prod_trap": {
+   "n": 166,
+   "rho": -0.178,
+   "p": 0.02152272733405839
+  },
+  "log_area_vs_cov_model": {
+   "n": 166,
+   "rho": 0.402,
+   "p": 8.195929959536409e-08
+  }
+ },
+ "partial_sdi_given_area": {
+  "wse_nmad": {
+   "n": 151,
+   "rho": 0.034,
+   "p": 0.6774608469960115
+  },
+  "area_nmad": {
+   "n": 39,
+   "rho": 0.064,
+   "p": 0.7008303765424498
+  },
+  "nrmse_prod": {
+   "n": 166,
+   "rho": 0.118,
+   "p": 0.13077031148387264
+  },
+  "ratio_prod_trap": {
+   "n": 166,
+   "rho": 0.173,
+   "p": 0.025679351453738605
+  },
+  "cov_model": {
+   "n": 166,
+   "rho": -0.022,
+   "p": 0.7822932791631239
+  }
+ },
+ "by_sdi_tercile": {
+  "low": {
+   "n": 57,
+   "sdi_range": [
+    1.1,
+    1.84
+   ],
+   "wse_nmad_median_cm": 7.0,
+   "cov_model_median": 0.543,
+   "nrmse_prod_median": 0.265
+  },
+  "mid": {
+   "n": 54,
+   "sdi_range": [
+    1.87,
+    2.8
+   ],
+   "wse_nmad_median_cm": 5.3,
+   "cov_model_median": 0.662,
+   "nrmse_prod_median": 0.222
+  },
+  "high": {
+   "n": 55,
+   "sdi_range": [
+    2.81,
+    8.4
+   ],
+   "wse_nmad_median_cm": 5.9,
+   "cov_model_median": 0.678,
+   "nrmse_prod_median": 0.285
+  }
+ },
+ "coverage_of_global": {
+  "global_reservoirs_ge_0p1km2": {
+   "n": 6687,
+   "sdi_p5_p50_p95": [
+    1.36,
+    2.79,
+    7.98
+   ],
+   "area_p5_p50_p95": [
+    0.28,
+    3.82,
+    107.51
+   ],
+   "frac_within_sample_range": 0.786
+  },
+  "global_lakes_ge_0p1km2": {
+   "n": 1427688,
+   "sdi_p5_p50_p95": [
+    1.12,
+    1.51,
+    2.93
+   ],
+   "area_p5_p50_p95": [
+    0.1,
+    0.24,
+    2.51
+   ],
+   "frac_within_sample_range": 0.375
+  }
+ },
+ "cov_model_by_size": {
+  "<1": {
+   "lakes": 35,
+   "pairs": 851,
+   "within_1sigma": 0.424,
+   "within_1p96sigma": 0.644,
+   "k_nmad": 1.84
+  },
+  "1-10": {
+   "lakes": 90,
+   "pairs": 2895,
+   "within_1sigma": 0.61,
+   "within_1p96sigma": 0.821,
+   "k_nmad": 1.04
+  },
+  "10-100": {
+   "lakes": 52,
+   "pairs": 1925,
+   "within_1sigma": 0.694,
+   "within_1p96sigma": 0.893,
+   "k_nmad": 0.94
+  },
+  ">100": {
+   "lakes": 10,
+   "pairs": 387,
+   "within_1sigma": 0.651,
+   "within_1p96sigma": 0.881,
+   "k_nmad": 0.97
+  }
+ },
+ "components_by_size": {
+  "<1": {
+   "wse_nmad_cm": 7.6,
+   "level_change_nmad_cm": 10.5,
+   "area_var_share_median": 0.51
+  },
+  "1-10": {
+   "wse_nmad_cm": 6.2,
+   "level_change_nmad_cm": 8.6,
+   "area_var_share_median": 0.34
+  },
+  "10-100": {
+   "wse_nmad_cm": 6.3,
+   "level_change_nmad_cm": 8.1,
+   "area_var_share_median": 0.14
+  },
+  ">100": {
+   "wse_nmad_cm": 5.8,
+   "level_change_nmad_cm": 8.1,
+   "area_var_share_median": 0.08
+  }
+ }
+}

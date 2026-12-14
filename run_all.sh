@@ -18,3 +18,5 @@ $PY 08_error_model.py            # empirical error model, cross-validation, dete
 $PY 09_sensitivity.py
 $PY 10_figures.py
 $PY 11_numbers.py                # every number and table quoted in the paper
+$PY 12_morphometry.py            # lake morphometry (HydroLAKES) and domain of the error model
+$PY 13_fig_morphometry.py        # Fig. 6
